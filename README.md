@@ -2,11 +2,11 @@
 
 *Enhanced Information for the Informed Citizen*
 
-**Star Citizen 5.0.0 LIVE · English · Build 13468618 · Community release 5.0.0**
+**Star Citizen 5.0.0 LIVE · English · Build 13468618 · Community release 5.0.0 revision 2**
 
 OmniDex puts route details in contract titles, equipment stats in item descriptions and ship roles in Fleet Manager. You can also choose which ships appear first at the ASOP terminal.
 
-**Download** `OmniDex-Localization-5.0.0.zip` from the GitHub release for `v5.0.0`. This package targets the English LIVE client for build 13468618. Check compatibility again after a patch.
+**Download** `OmniDex-Localization-5.0.0-r2.zip` from the GitHub release for `v5.0.0-r2`. This package targets the English LIVE client for build 13468618. Check compatibility again after a patch.
 
 [Screenshots](#screenshots) · [Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
 
@@ -97,7 +97,7 @@ Look for **[BP]** on contracts with a possible blueprint reward. **[BP]**\\* ind
 
 Several Covalex routes share a title. Open Details to check blueprint eligibility and possible rewards for the contract.
 
-Stanton Lagrange stations share their names with the map. Their labels can include both the code and station name on a route card. Clinics retain their full names.
+Stanton Lagrange stations use short codes such as **CRU-L1** and **ARC-L1** on route cards and the map. Objectives and the HUD tracker still request full addresses. Clinics keep their full names.
 
 | Code | Station |
 | --- | --- |
