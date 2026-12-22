@@ -238,6 +238,8 @@ The category in brackets shows which event track receives the points. The same p
 
 ## Equipment and resources
 
+Radar tooltips list power pips, minimum and maximum aim assist ranges, and the retention buffer first. The buffer shows how far an existing lock can persist beyond the assist range. For the BroadSpec, match the S2 or S3 block to your radar size.
+
 The number in brackets after a mineable resource name, such as Gold [3585], is a reference radar signature. Individual rock variants and combined contacts can give different readings.
 
 [Shop] marks an item listed for in-game purchase. Prices are reference amounts in aUEC. Stock and prices vary by location. OmniDex uses player reports from UEX via [EverArk](https://everark-sc.com/en/gear) where matched. Some earlier listings have not been reconfirmed. A missing price means OmniDex has no reliable amount for that entry.
