@@ -6,3 +6,5 @@
 /.gitattributes text eol=lf
 /.gitignore text eol=lf
 "/installation instructions.txt" -text
+
+/screenshots/*.webp binary

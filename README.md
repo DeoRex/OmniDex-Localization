@@ -8,7 +8,7 @@ OmniDex puts route details in contract titles, equipment stats in item descripti
 
 **Download** `OmniDex-Localization-5.0.0.zip` from the GitHub release for `v5.0.0`. This package targets the English LIVE client for build 13468618. Check compatibility again after a patch.
 
-[Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
+[Screenshots](#screenshots) · [Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
 
 **Made by the Community.** OmniDex is an unofficial Star Citizen fan project by DeoRex. It is independent of the Cloud Imperium group of companies. Star Citizen and all third-party content belong to their respective owners.
 
@@ -37,6 +37,59 @@ For a plain-text guide, open [installation instructions.txt](installation%20inst
 
 6. **Enable English.** Look for `USER.cfg` directly inside `LIVE`. If it exists, back it up, then edit its language line to read `g_language = english`. Add the line if missing. Preserve all other settings. If there is no config, copy `USER.cfg.example` from the ZIP into `LIVE` and rename the copy to `USER.cfg`.
 7. **Start LIVE.** Look for **DeoRex's OmniDex 5.0.0** on the play screen. If it is missing, check for a doubled folder, a hidden `.txt` extension or the wrong game channel.
+
+## Screenshots
+
+| Planetary hauling | Salvage rights |
+| --- | --- |
+| ![Covalex Direct routes between Orison and Seraphim, plus Yela ArcCorp 157](screenshots/planetary-hauling.webp) | ![Salvage claims with the hull above the claim number and the fee on the right](screenshots/salvage-rights.webp) |
+
+<details>
+<summary>Mercenary and bounty contracts</summary>
+
+**Routine Patrol** shows reputation, encounters and possible blueprint rewards.
+
+![Foxwell patrol showing reputation, ship encounters and blueprint rewards](screenshots/mercenary.webp)
+
+**Reclusive Bounty** shows the target ship and each wave of escorts.
+
+![Extreme risk bounty with a Polaris target and hostile waves](screenshots/bounty.webp)
+
+</details>
+
+<details>
+<summary>Weapons, armor and ship equipment</summary>
+
+| Verdict LMG | Arlington Everglade |
+| --- | --- |
+| ![Verdict LMG loot and blueprint tags, damage and alternate fire](screenshots/verdict.webp) | ![Arlington Everglade rifle fire modes, recoil and reload times](screenshots/arlington.webp) |
+
+| ADP Core Grey | SureStop shield |
+| --- | --- |
+| ![ADP Core Grey shop price, damage reduction and temperature limits](screenshots/adp-core.webp) | ![SureStop shield capacity, regeneration and recharge delays](screenshots/surestop.webp) |
+
+| NDB-30 repeater | SparkFire quantum drive |
+| --- | --- |
+| ![NDB-30 repeater damage, capacitor shots and dismantling yields](screenshots/ndb-30.webp) | ![SparkFire quantum drive speed, spool time and fuel efficiency](screenshots/sparkfire.webp) |
+
+**Pitman mining laser**
+
+![Pitman mining laser range and modifier values](screenshots/pitman.webp)
+
+</details>
+
+<details>
+<summary>Fleet Manager and version check</summary>
+
+**Fleet Manager**
+
+![Ships grouped by role and size in Fleet Manager](screenshots/fleet-manager.webp)
+
+**Game and localization versions**
+
+![OmniDex version and compatible game build on the play screen](screenshots/play-screen.webp)
+
+</details>
 
 ## Contract list and briefings
 

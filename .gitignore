@@ -12,3 +12,7 @@
 !/Data/Localization/english/
 /Data/Localization/english/*
 !/Data/Localization/english/global(OmniDex).ini
+
+!/screenshots/
+/screenshots/*
+!/screenshots/*.webp
