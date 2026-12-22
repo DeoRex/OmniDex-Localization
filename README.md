@@ -50,18 +50,26 @@ For a plain-text guide, open [installation instructions.txt](installation%20inst
 
 ### Salvage rights
 
-The ship appears above the claim number. The fee stays on the right so you can compare claims at a glance.
+Compare the first five claims. OmniDex puts the hull name in blue above the claim number so you can scan the ships and fees together.
 
-![Salvage claims with the hull above the claim number and the fee on the right](screenshots/salvage-rights.webp)
+| Star Citizen default | OmniDex |
+| :---: | :---: |
+| <img src="screenshots/salvage-rights-cig.webp" alt="Default salvage offers start with the claim number and include the full ship name" width="327"> | <img src="screenshots/salvage-rights.webp" alt="The same first five claims with Vanguard Sentinel, Nomad, Corsair, M2 Hercules and Retaliator highlighted" width="350"> |
 
 <details>
 <summary>Mercenary and bounty contracts</summary>
 
-**Routine Patrol** shows reputation, encounters and possible blueprint rewards.
+The default lists below show how the game labels each contract. The OmniDex examples that follow come from different offer lists.
+
+| Mercenary, default | Bounty Hunter, default |
+| :---: | :---: |
+| <img src="screenshots/mercenary-cig.webp" alt="Default Foxwell, Combat Gauntlet and Covalex recovery titles" width="324"> | <img src="screenshots/bounty-cig.webp" alt="Default bounty offers with the risk level after the target name" width="325"> |
+
+**OmniDex Mercenary** highlights difficulty, recovery ships and reward tags. The Routine Patrol briefing lists reputation, encounters and possible blueprints.
 
 ![Foxwell patrol showing reputation, ship encounters and blueprint rewards](screenshots/mercenary.webp)
 
-**Reclusive Bounty** shows the target ship and each wave of escorts.
+**OmniDex Bounty Hunter** puts the risk level first. The selected Reclusive Bounty shows the target ship and each wave of escorts.
 
 ![Extreme risk bounty with a Polaris target and hostile waves](screenshots/bounty.webp)
 
