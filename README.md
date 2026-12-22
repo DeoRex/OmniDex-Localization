@@ -8,7 +8,7 @@ OmniDex puts route details in contract titles, equipment stats in item descripti
 
 **Download** `OmniDex-Localization-5.0.0-r2.zip` from the GitHub release for `v5.0.0-r2`. This package targets the English LIVE client for build 13468618. Check compatibility again after a patch.
 
-[Screenshots](#screenshots) · [Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
+[Compare hauling offers](#compare-hauling-offers) · [More screenshots](#screenshots) · [Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
 
 **Made by the Community.** OmniDex is an unofficial Star Citizen fan project by DeoRex. It is independent of the Cloud Imperium group of companies. Star Citizen and all third-party content belong to their respective owners.
 
@@ -17,6 +17,14 @@ OmniDex puts route details in contract titles, equipment stats in item descripti
 > OmniDex adds information to Star Citizen's existing English localization. Cloud Imperium Games (CIG) may ask me to stop distributing it at any time. If CIG asks, I will stop distribution and promptly remove the localization from this repository and all release downloads I control.
 >
 > Use this community localization at your own discretion. See the [Community Localization Update](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/star-citizen-community-localization-update), [RSI Terms of Service](https://robertsspaceindustries.com/en/tos) and [fan localization policy](https://support.robertsspaceindustries.com/hc/en-us/articles/360006895793-Star-Citizen-Fankit-and-Fandom-FAQ).
+
+## Compare hauling offers
+
+Look at the 160k and 163k offers. Both say **Direct Medium Cargo Haul** in the standard list. OmniDex shows that the first goes from Orison to Seraphim and the other brings you back.
+
+| Star Citizen default | OmniDex |
+| :---: | :---: |
+| <img src="screenshots/planetary-hauling-cig.webp" alt="Covalex hauling offers showing rank, haul type and payment" width="303"> | <img src="screenshots/planetary-hauling.webp" alt="The same list with Orison to Seraphim on the first offer and Seraphim to Orison on the third" width="356"> |
 
 ## Install on Windows
 
@@ -40,9 +48,11 @@ For a plain-text guide, open [installation instructions.txt](installation%20inst
 
 ## Screenshots
 
-| Planetary hauling | Salvage rights |
-| --- | --- |
-| ![Covalex Direct routes between Orison and Seraphim, plus Yela ArcCorp 157](screenshots/planetary-hauling.webp) | ![Salvage claims with the hull above the claim number and the fee on the right](screenshots/salvage-rights.webp) |
+### Salvage rights
+
+The ship appears above the claim number. The fee stays on the right so you can compare claims at a glance.
+
+![Salvage claims with the hull above the claim number and the fee on the right](screenshots/salvage-rights.webp)
 
 <details>
 <summary>Mercenary and bounty contracts</summary>
