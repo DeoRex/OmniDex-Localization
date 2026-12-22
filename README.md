@@ -122,7 +122,7 @@ The fleet lists differ, but both show the **Aegis Reclaimer**. Compare its name 
 
 **OmniDex**
 
-The Reclaimer appears in the 21xx salvage group with its size, pilot weapons and crew tag. Its location fits on one line as CRU-L1.
+The Reclaimer appears in the 21xx salvage group with its size, armament and crew tag. Its location fits on one line as CRU-L1.
 
 ![The Reclaimer with the 2110 sorting prefix, Salvage role and S6 size at CRU-L1](screenshots/fleet-manager.webp)
 
