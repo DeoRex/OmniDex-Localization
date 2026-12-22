@@ -76,32 +76,55 @@ The default lists below show how the game labels each contract. The OmniDex exam
 </details>
 
 <details>
-<summary>Weapons, armor and ship equipment</summary>
+<summary>Compare the Verdict LMG, ADP Core Grey and SparkFire</summary>
 
-| Verdict LMG | Arlington Everglade |
-| --- | --- |
-| ![Verdict LMG loot and blueprint tags, damage and alternate fire](screenshots/verdict.webp) | ![Arlington Everglade rifle fire modes, recoil and reload times](screenshots/arlington.webp) |
+**Verdict LMG** adds loot and blueprint tags, damage per shot and the performance of each fire mode.
 
-| ADP Core Grey | SureStop shield |
-| --- | --- |
-| ![ADP Core Grey shop price, damage reduction and temperature limits](screenshots/adp-core.webp) | ![SureStop shield capacity, regeneration and recharge delays](screenshots/surestop.webp) |
+| Star Citizen default | OmniDex |
+| :---: | :---: |
+| <img src="screenshots/verdict-cig.webp" alt="Verdict LMG with battery, fire rate and effective range" width="340"> | <img src="screenshots/verdict.webp" alt="Verdict LMG with acquisition tags, fire modes and damage falloff" width="340"> |
 
-| NDB-30 repeater | SparkFire quantum drive |
-| --- | --- |
-| ![NDB-30 repeater damage, capacitor shots and dismantling yields](screenshots/ndb-30.webp) | ![SparkFire quantum drive speed, spool time and fuel efficiency](screenshots/sparkfire.webp) |
+**ADP Core Grey** shows the shop price beside the item name. Its radiation figures match the capacity and dissipation values at the bottom of the default tooltip.
 
-**Pitman mining laser**
+| Star Citizen default | OmniDex |
+| :---: | :---: |
+| <img src="screenshots/adp-core-cig.webp" alt="ADP Core Grey with damage reduction, temperature and radiation stats" width="340"> | <img src="screenshots/adp-core.webp" alt="ADP Core Grey with shop price, protection and dismantling yield" width="340"> |
 
-![Pitman mining laser range and modifier values](screenshots/pitman.webp)
+**SparkFire** shows the drive size, class and grade in the title. The performance section includes spool time, cooldown and estimated travel time over 10 Gm.
+
+| Star Citizen default | OmniDex |
+| :---: | :---: |
+| <img src="screenshots/sparkfire-cig.webp" alt="SparkFire quantum drive with class, grade and quantum speed" width="340"> | <img src="screenshots/sparkfire.webp" alt="SparkFire with performance, fuel efficiency and dismantling materials" width="340"> |
 
 </details>
 
 <details>
-<summary>Fleet Manager and version check</summary>
+<summary>More OmniDex equipment examples</summary>
 
-**Fleet Manager**
+| Arlington Everglade | SureStop shield |
+| --- | --- |
+| ![Arlington Everglade rifle fire modes, recoil and reload times](screenshots/arlington.webp) | ![SureStop shield capacity, regeneration and recharge delays](screenshots/surestop.webp) |
 
-![Ships grouped by role and size in Fleet Manager](screenshots/fleet-manager.webp)
+| NDB-30 repeater | Pitman mining laser |
+| --- | --- |
+| ![NDB-30 repeater damage, capacitor shots and dismantling yields](screenshots/ndb-30.webp) | ![Pitman mining laser range and modifier values](screenshots/pitman.webp) |
+
+</details>
+
+<details>
+<summary>Compare Fleet Manager labels and check the game version</summary>
+
+The fleet lists differ, but both show the **Aegis Reclaimer**. Compare its name and location in each view.
+
+**Star Citizen default**
+
+![The Aegis Reclaimer at CRU-L1 Ambitious Dream Station](screenshots/fleet-manager-cig.webp)
+
+**OmniDex**
+
+The Reclaimer appears in the 21xx salvage group with its size, pilot weapons and crew tag. Its location fits on one line as CRU-L1.
+
+![The Reclaimer with the 2110 sorting prefix, Salvage role and S6 size at CRU-L1](screenshots/fleet-manager.webp)
 
 **Game and localization versions**
 
