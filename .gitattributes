@@ -1,0 +1,8 @@
+/Data/Localization/english/global(OmniDex).ini -text diff
+/USER.cfg.example -text
+*.md text eol=lf
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+"/installation instructions.txt" -text

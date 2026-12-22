@@ -1,0 +1,252 @@
+# DeoRex's OmniDex [Localization]
+
+*Enhanced Information for the Informed Citizen*
+
+**Star Citizen 5.0.0 LIVE · English · Build 13468618 · Community release 5.0.0**
+
+OmniDex puts route details in contract titles, equipment stats in item descriptions and ship roles in Fleet Manager. You can also choose which ships appear first at the ASOP terminal.
+
+**Download** `OmniDex-Localization-5.0.0.zip` from the GitHub release for `v5.0.0`. This package targets the English LIVE client for build 13468618. Check compatibility again after a patch.
+
+[Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
+
+**Made by the Community.** OmniDex is an unofficial Star Citizen fan project by DeoRex. It is independent of the Cloud Imperium group of companies. Star Citizen and all third-party content belong to their respective owners.
+
+> **Distribution notice**
+>
+> OmniDex adds information to Star Citizen's existing English localization. Cloud Imperium Games (CIG) may ask me to stop distributing it at any time. If CIG asks, I will stop distribution and promptly remove the localization from this repository and all release downloads I control.
+>
+> Use this community localization at your own discretion. See the [Community Localization Update](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/star-citizen-community-localization-update), [RSI Terms of Service](https://robertsspaceindustries.com/en/tos) and [fan localization policy](https://support.robertsspaceindustries.com/hc/en-us/articles/360006895793-Star-Citizen-Fankit-and-Fandom-FAQ).
+
+## Install on Windows
+
+For a plain-text guide, open [installation instructions.txt](installation%20instructions.txt) in Notepad.
+
+1. **Close Star Citizen.** In File Explorer, turn on **View → Show → File name extensions**. Extract the ZIP. Open any enclosing folder until you see `Data`, this README and `USER.cfg.example` together.
+2. **Open the LIVE folder.** In the RSI Launcher, select **Star Citizen** and choose **LIVE**. Click the **gear icon (Settings)** and select **Show in Explorer**. This opens your installed `LIVE` folder directly. Leave this window open for the next steps.
+3. **Keep your current localization.** If `LIVE\Data\Localization\english\global.ini` exists, rename it to `globalold.ini`. If that backup name is taken, use a fresh name like `globalold-2.ini` and remember it. If there is already a `global(OmniDex).ini`, move it to a safe folder first. Skip this step on a clean installation.
+4. **Copy the extracted `Data` folder directly into `LIVE`.** Merge existing folders. If Windows asks to replace a file, cancel and check step 3. Copy only the `Data` folder. Avoid creating `LIVE\Data\Data`. Check the copied file at this path.
+
+   `LIVE\Data\Localization\english\global(OmniDex).ini`
+
+5. **Activate OmniDex.** In that `english` folder, remove **(OmniDex)** from the filename. Make sure there is just one `.ini` extension. Check the active file at this path.
+
+   `LIVE\Data\Localization\english\global.ini`
+
+   ![Press F2 on global(OmniDex).ini, highlight only (OmniDex), then press Delete and Enter to get global.ini.](OmniDex-Activation.png)
+
+6. **Enable English.** Look for `USER.cfg` directly inside `LIVE`. If it exists, back it up, then edit its language line to read `g_language = english`. Add the line if missing. Preserve all other settings. If there is no config, copy `USER.cfg.example` from the ZIP into `LIVE` and rename the copy to `USER.cfg`.
+7. **Start LIVE.** Look for **DeoRex's OmniDex 5.0.0** on the play screen. If it is missing, check for a doubled folder, a hidden `.txt` extension or the wrong game channel.
+
+## Contract list and briefings
+
+Look for **[BP]** on contracts with a possible blueprint reward. **[BP]**\\* indicates conditions may vary by contract, rank or location. Check the briefing before accepting. Neither marker guarantees a particular blueprint.
+
+Several Covalex routes share a title. Open Details to check blueprint eligibility and possible rewards for the contract.
+
+Stanton Lagrange stations share their names with the map. Their labels can include both the code and station name on a route card. Clinics retain their full names.
+
+| Code | Station |
+| --- | --- |
+| ARC-L1 | Wide Forest Station |
+| ARC-L2 | Lively Pathway Station |
+| ARC-L3 | Modern Express Station |
+| ARC-L4 | Faint Glen Station |
+| ARC-L5 | Yellow Core Station |
+| CRU-L1 | Ambitious Dream Station |
+| CRU-L4 | Shallow Fields Station |
+| CRU-L5 | Beautiful Glen Station |
+| HUR-L1 | Green Glade Station |
+| HUR-L2 | Faithful Dream Station |
+| HUR-L3 | Thundering Express Station |
+| HUR-L4 | Melodic Fields Station |
+| HUR-L5 | High Course Station |
+| MIC-L1 | Shallow Frontier Station |
+| MIC-L2 | Long Forest Station |
+| MIC-L3 | Endless Odyssey Station |
+| MIC-L4 | Red Crossroads Station |
+| MIC-L5 | Modern Icarus Station |
+
+### Repeatable missions
+
+Blue **[REP]** marks a reputation run and **[$]** marks a money run. These recommendations depend on your travel time, equipment and available buyers.
+
+Combat Gauntlet keeps the scenario number on the first line and the recommendation on the second. Prices and blueprint eligibility can vary.
+
+### City shuttles and hauling
+
+**Direct** appears in blue, followed by the job and rank in white. The route appears below it. Blue marks major hubs. Smaller stops such as ARC-L1 and PSS-Delta stay white.
+
+For a short reputation run, match the two names in the same row in either direction. A route between two blue names can still cross the system. For example, Seraphim to Orison is a local shuttle, while Seraphim to Lorville takes you to a different planet.
+
+| City on the card | Orbital stop on the card | Spaceport | Orbital station |
+| --- | --- | --- | --- |
+| Area18 | Baijini | Riker Memorial Spaceport | Baijini Point |
+| Lorville | Everus | Teasa Spaceport | Everus Harbor |
+| New Babbage | Tressler | NB Int. Spaceport | Port Tressler |
+| Orison | Seraphim | August Dunlow Spaceport | Seraphim Station |
+
+Offer cards use compact names where the game provides a separate mission name. For example, **Yela ArcCorp 157** expands to **ArcCorp Mining Area 157 on Yela** in the objective. Both the objective panel and HUD tracker request full addresses for pickups and deliveries. A site with a single shared label can still show the same text in both places. Longer names may wrap.
+
+The first line gives the haul size and rank when supplied. The next line shows pickup > drop-off. For multi-stop jobs, **From** marks the shared pickup and **To** marks the shared drop-off. Check the itinerary for individual stops on circuits and line hauls.
+
+A fixed SCU figure in a hauling title is the listed cargo volume. Check the briefing for the largest container and the manifest for variable loads.
+
+### Deliveries, mining and player bounties
+
+- **Pickup > drop-off** shows the route when the contract supplies both locations. **1st** shows the first listed pickup and drop-off. Check the itinerary for additional stops and which package goes where. Some shared titles lack consistent route fields.
+- **Purchase orders** show the drop-off on the second line. Blue brackets name required minerals when the game data confirms them. [Borase + Silicon + 5 more] means both named materials are required along with five others. [2 minerals] means the pair varies. Check the objectives for the full order.
+- **PvP bounties** show the player name in blue above the contract title.
+
+### Salvage and recovery
+
+Salvage claims show the short ship name in blue brackets above the claim number and salvage rights. The briefing retains the full ship label. Fleet Manager names and sorting numbers are unchanged.
+
+Cargo recovery offers show the mission name first. On the next line, the bracketed hull identifies the recovery target. The location after the divider comes from the same field as the pickup site in the briefing. The delivery destination stays in the briefing. Long addresses can wrap. A slash separates possible hulls on shared jobs. Prices on salvage claims show the configured buy-in, separate from the payout. Confirm the offer before accepting. Turn-in contracts can require components as well as material. A recovery objective does not establish salvage rights.
+
+Medium Covalex and Red Wind recoveries identify the A2 Hercules in the title. Open the briefing for hostile ship totals and wave details where available. Counts cover all configured waves, including reinforcements. An uncrewed cargo ship can have hostile escorts. Missing threat information never guarantees a safe site.
+
+Cooldown refers to the personal timer. Approximate times use the configured base before variation. None (personal) means the personal timer is disabled or zero. Availability can still depend on other players, prerequisites and mission generation. Shared descriptions can cover multiple variants. Unconfirmed means a time override conflicts with the enabled setting.
+
+When available, the description starts with encounter warnings and equipment, reward information, cooldowns, ship details and blueprint lists. The original briefing follows. Base reputation is shown only for matching fixed game-data rewards. Live bonuses, penalties and mission outcomes can affect the final award. Missing amounts mean the value is unconfirmed.
+
+### Mission objectives
+
+Some offers, including Mercenary contracts, show the briefing without a Primary Objectives panel. The game controls when objectives appear. After accepting, track the contract to see the current objective on the HUD.
+
+### Contract tags
+
+Difficulty comes first where known. VLRT through ERT are bounty risk levels. Yellow, Orange and Red are written in the same blue highlight as other tags.
+
+A site tag identifies a stop or objective. It does not guarantee an indoor fight. A shared title can omit the tag when destinations vary.
+
+| Tag | Site |
+| --- | --- |
+| [PAF] | Platform Alignment Facility |
+| [OLP] | Orbital Laser Platform |
+| [Bunker] | Underground facility |
+| [ASD] | ASD site or lab |
+| [DC] | Distribution center |
+| [QV] | QV Breaker station |
+| [Kareah] | Security Post Kareah |
+| [Asteroid Base] | Asteroid base interior |
+| [Cave] | Cave |
+
+### Reading ship and blueprint details
+
+Ship counts describe configured waves. Reinforcements and allied help can depend on mission events. A ship tag identifies an encounter, without promising a salvageable wreck.
+
+Blueprint lists show possible items. A percentage refers to the pool roll. It does not give the chance for each item. System, region and order labels identify alternatives when multiple contracts share one description. A label of "During mission" refers to a reward tied to mission progress. Server availability and actual drops can vary.
+
+### Event points
+
+The category in brackets shows which event track receives the points. The same points count toward the event total. On shared descriptions, use the value matching your destination, requested material or Decari pod count. A party split shows the total available to the group. Event availability depends on the server.
+
+## Equipment and resources
+
+The number in brackets after a mineable resource name, such as Gold [3585], is a reference radar signature. Individual rock variants and combined contacts can give different readings.
+
+[Shop] marks an item listed for in-game purchase. Prices are reference amounts in aUEC. Stock and prices vary by location. OmniDex uses player reports from UEX via [EverArk](https://everark-sc.com/en/gear) where matched. Some earlier listings have not been reconfirmed. A missing price means OmniDex has no reliable amount for that entry.
+
+[BP] means the item has a recorded blueprint. A blueprint alone does not establish a shop sale or a loot drop. [Promo] includes past event merchandise and promotional editions.
+
+For equipment, [Loot] means the item can appear as loot. This includes gear recovered from NPCs and bosses, as well as items tied to events. OmniDex checks individual variants against the game files and [Loot Verse](https://loot-verse.com/). Some variants share a name. A [Loot] tag means at least one variant using that name has a loot source. An item without a source tag may still be obtainable. Availability can change. The tag does not indicate drop frequency or resale value. A program tag such as [Subscriber] describes a distribution source. The same item can also be found in game. [Pledge] means the item has been offered through the pledge store, sometimes as part of a bundle. It may also be available through loot or crafting.
+
+[Wikelo] includes fixed trades, random prizes and gear supplied with a trade reward. The Snow Camo FarSight comes mounted on the Snow Camo Zenith. [Prison] identifies gear issued to inmates at Klescher. [Reward] can refer to past events. BP:Y means the item has a recorded blueprint. Some blueprints were offered only during events.
+
+## Read a tractor beam label
+
+- **[S2 MIL-A] FR-76 [Shield]** means size 2, military class, grade A. The final tag identifies the component. Grade describes the model. It does not report wear or remaining health.
+- **MIL** military, **CIV** civilian, **IND** industrial, **STL** stealth, **CMP** competition. Some specialized parts have no published class or grade.
+- **[S3] CF-337 Panther Repeater [Energy]** shows weapon size and damage family. Guns use **[Ballistic]**, **[Energy]** or **[Distortion]**. Rocket launchers use **[Rocket Pod]**.
+- **[S1 CS] Spark Missile** shows the size and seeker. **CS** means cross section, **EM** electromagnetic and **IR** infrared.
+
+## Organize your ASOP fleet
+
+Move one ship to the top, group ships by what you use them for, or put your entire fleet in your own order. OmniDex reserves **0000–0999** for you. With the ASOP terminal sorted by **name, ascending (A–Z)**, your ships appear in numerical order, lowest first. Vehicles you leave alone follow in their standard OmniDex groups.
+
+### Find the ship list
+
+1. Close Star Citizen. In the RSI Launcher select **LIVE**, click the **gear icon (Settings)** and choose **Show in Explorer**.
+2. Open `Data\Localization\english`. Save a backup of the active `global.ini` outside the game folder. Right-click the active file and open it in a plain-text editor such as Notepad, Notepad++ or VS Code.
+3. Select the line below and press **Ctrl+C** to copy it. In the editor press **Ctrl+Home** to go to the top, **Ctrl+F** to open Find, **Ctrl+V** to paste, then **Enter**. Use plain-text search with regular expressions turned off.
+
+   ```ini
+   vehicle_NameAEGS_Avenger_Dead=6250 (Interceptor) S2 Advocacy Avenger
+   ```
+
+   This is the first entry in the main ship list. If you have already changed its number, search for just `vehicle_NameAEGS_Avenger_Dead=`.
+
+4. Press **Esc** to close Find. Scroll through the list or press **Ctrl+F** again and type your ship's name, such as `Drake Vulture`. Press **F3** or click **Find Next** until you see the right variant on a `vehicle_Name` line with four digits after `=`. Skip descriptions and short names. If a vehicle lacks a four-digit prefix, leave it unchanged.
+
+### Set your order
+
+Change **only the four digits after the equals sign**. Keep the leading zeros, the space and everything else on the line. Edit the existing line once. Avoid Replace All.
+
+**Before**
+
+```ini
+vehicle_NameDRAK_Vulture=2150 (Salvage) S2 Drake Vulture [2x1]
+```
+
+**After**
+
+```ini
+vehicle_NameDRAK_Vulture=0010 (Salvage) S2 Drake Vulture [2x1]
+```
+
+For example, give your Vulture `0010`, your Avenger Titan `0020` and your Buccaneer `0030`. They appear in that order before the standard groups. Give the 85X `0015` later to put it between the Vulture and Titan without renumbering anything else.
+
+- Start at `0000` if you like. Use unique numbers for an exact order. A shared number groups vehicles together without specifying which comes first.
+- Edit variants separately. Copies that share one name entry also share its number. The prefix can appear anywhere the game displays that name.
+- Press **Ctrl+S** to save, keeping the filename `global.ini` and the original **UTF-8 with BOM** encoding. Relaunch LIVE and check the ASOP terminal in ascending name order.
+- To undo an edit, find the same key in a clean copy of this release and restore its original four digits.
+
+### Read the fleet labels
+
+OmniDex groups ships by use. A variant can sort by the capability that sets it apart from the rest of its family. The numbers 17xx, 51xx and 53xx group torpedo, multirole and utility craft respectively.
+
+- Interdiction includes ships equipped to disable targets. [EMP] alone does not indicate quantum control. Look for [QMP] or [QED] for that capability.
+- [Stealth] identifies a stock armor multiplier of 0.75 or lower on each of IR, EM and cross-section. Actual detection depends on the fit and operating conditions.
+- ASOP shows cargo capacity. [Hauler] marks a secondary hauling role. [Extra QT Fuel] marks the Rambler’s additional quantum tank.
+- [Duo] calls out a useful second operator. [Crew] highlights multiple stations. In [2x4,2x3], the first pair is two size 4 guns and the second is two size 3 guns. OmniDex highlights the main armament. Some labels include linked turrets or the available mount size. Check the installed fit and crew assignments before counting on every gun firing from the pilot seat.
+- A driver turret accepts driver control. A remote turret can have a separate operator. Entering its camera and firing linked guns from the pilot seat are different actions. A base fit gives the standard hull’s equipment as a reference for a paint or variant.
+- [Cargo Bed] identifies the PELICAN’s freight module. [Modular] marks a configurable hull. The MPUV needs a fitted module for freight. The 1C grid measures 4 SCU and the 1T rack measures 16 SCU. Grid volume alone does not establish door clearance.
+- [3xS5 Msl] highlights the Harbinger’s three size 5 missiles. Missile and torpedo loads can change.
+
+### Picking a vehicle
+
+A primary role tells you why you would retrieve the vehicle. A variant can sort separately when it adds a different working capability. The name keeps the ship model even when a role changes.
+
+- Hauler identifies ships worth choosing for freight contracts or commodity runs. Small freight variants qualify for starter work. [Hauler] highlights a meaningful secondary freight role, including the Prowler Utility. ASOP shows total capacity. Check the largest required container and your route before accepting.
+- [Camera], [Sensor] and [Fabrication] identify fitted hardware. [No QT] highlights local transfers. A fitted mount does not guarantee a working gameplay loop.
+- The 41xx group contains support ships. 52xx covers scouts and 71xx covers shuttles. Ground vehicles use 81xx for air defense, 87xx for mining, 88xx for support and 89xx for armored personnel carriers.
+- ATLS sizes follow the suit record. A GEO’s S0 mining head is separate from the S1 suit.
+
+### Standard groups
+
+| Range | Examples |
+| --- | --- |
+| 0000–0999 | Your personal order, empty by default |
+| 1000–1999 | Warships, carriers, gunships, bombers and dropships |
+| 2000–2999 | Mining, salvage, industrial, refining and construction |
+| 3000–3999 | Hauling, refueling, repair, towing, passenger and touring |
+| 4000–4999 | Medical, support, interdiction, data, science and reporting |
+| 5000–5999 | Expedition, multirole, scouting and utility |
+| 6000–6999 | Fighters, interceptors and dogfighters |
+| 7000–7999 | Snubs, shuttles and racers |
+| 8000–8999 | Ground vehicles and gravlev |
+| 9000–9999 | Mechs |
+
+Standard codes group similar ships and can repeat. In `2150`, the first two digits identify salvage, the third places size S2 within that role, and the last distinguishes some variants. You can ignore that convention in the personal range.
+
+## Update or restore
+
+- **Update** after a game patch. Keep your original pre-OmniDex backup. Save the current OmniDex file under another unused name, install the new file, then transfer your custom prefixes by vehicle key. Copying the entire old file back would undo the update.
+- **Disable** OmniDex with the game closed by renaming the active file to an unused name such as `global(OmniDex).ini`. To return to your previous pack, rename your saved `globalold.ini` back to `global.ini`. If you had no custom file before, leave no active `global.ini` in that folder.
+- **Restore your config** if needed. Return the language setting to its original value. Only remove a config created solely for OmniDex if you have made no other changes.
+- **Troubleshooting** — If a patch introduces raw @ labels, disable OmniDex and check the same screen again. When reporting an issue, include the game build, screen, exact item or contract and a screenshot with personal details hidden.
+
+## Credits and scope
+
+OmniDex uses CIG’s English localization. [MrKraken’s StarStrings](https://github.com/MrKraken/StarStrings) was a reference during development. Some missing labels use OmniDex wording inferred from game records. This version targets LIVE only.

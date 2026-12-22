@@ -1,0 +1,70 @@
+DeoRex's OmniDex [Localization]
+Star Citizen 5.0.0 LIVE  |  English  |  Windows
+
+Close Star Citizen before you start. Leave the RSI Launcher open.
+
+1. Open your LIVE folder
+
+   In the RSI Launcher, select Star Citizen and choose LIVE.
+   Click the gear icon (Settings), then click Show in Explorer.
+   This opens your LIVE folder. Keep this window open.
+
+2. Extract the download
+
+   In File Explorer, select View > Show > File name extensions.
+   Right-click the OmniDex ZIP and choose Extract All.
+   Open the extracted folder that contains this file and the Data folder.
+
+3. Back up your current localization
+
+   In the LIVE window, open Data\Localization\english.
+   If the folder does not exist yet, skip to step 4.
+
+   If you see global.ini, rename it to globalold.ini.
+   If that name is taken, use a new name such as globalold-2.ini.
+   If you see an older global(OmniDex).ini, move it somewhere safe.
+
+4. Copy the Data folder
+
+   Copy the extracted Data folder directly into LIVE.
+   Allow Windows to merge folders. If asked to replace a file, cancel
+   and check your backups in step 3. Avoid creating LIVE\Data\Data.
+
+   The new file should be here
+   LIVE\Data\Localization\english\global(OmniDex).ini
+
+5. Activate OmniDex
+
+   For a three-step visual guide, open OmniDex-Activation.png
+   in the extracted folder.
+
+   Remove (OmniDex) from the filename so it reads global.ini.
+   Keep just one .ini extension. The final path should be
+   LIVE\Data\Localization\english\global.ini
+
+6. Check the English language setting
+
+   Look for USER.cfg directly inside LIVE.
+
+   If you already have USER.cfg, back it up and open it in Notepad.
+   Update the g_language line or add it if missing. Keep your other
+   settings unchanged. Save the file. The line should read
+
+   g_language = english
+
+   If you have no USER.cfg, copy USER.cfg.example from the extracted
+   folder into LIVE and rename the copy to USER.cfg.
+
+7. Start Star Citizen LIVE
+
+   Look for DeoRex's OmniDex 5.0.0 on the play screen. If it is missing,
+   check the path in step 5 and make sure the file hasn't been named
+   global.ini.ini or global.ini.txt.
+
+To restore your previous setup
+
+   Close the game. Rename the active global.ini to global(OmniDex).ini
+   or another unused name. If you backed up a previous localization,
+   rename that backup to global.ini. Otherwise leave no active global.ini.
+   Restore your original language setting if you changed it. Only remove
+   USER.cfg if you created it for OmniDex and made no other changes.
