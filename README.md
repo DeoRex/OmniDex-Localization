@@ -194,7 +194,7 @@ A fixed SCU figure in a hauling title is the listed cargo volume. Check the brie
 
 ### Salvage and recovery
 
-Salvage claims show the short ship name in blue brackets above the claim number and salvage rights. The briefing retains the full ship label. Fleet Manager names and sorting numbers are unchanged.
+Salvage claims show the short ship name in blue brackets followed by the location, for example `[Retaliator] | CRU-L1`. The claim number and salvage rights appear on the next line. The briefing retains the full ship label. Fleet Manager names and sorting numbers are unchanged.
 
 Cargo recovery offers show the mission name first. On the next line, the bracketed hull identifies the recovery target. The location after the divider comes from the same field as the pickup site in the briefing. The delivery destination stays in the briefing. Long addresses can wrap. A slash separates possible hulls on shared jobs. Prices on salvage claims show the configured buy-in, separate from the payout. Confirm the offer before accepting. Turn-in contracts can require components as well as material. A recovery objective does not establish salvage rights.
 
