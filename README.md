@@ -6,7 +6,7 @@
 
 OmniDex puts route details in contract titles, equipment stats in item descriptions and ship roles in Fleet Manager. You can also choose which ships appear first at the ASOP terminal.
 
-**Download** `OmniDex-Localization-5.0.0.zip` from the 5.0.0 release. This package targets the English LIVE client for build 13468618. Check compatibility again after a patch.
+[**Download OmniDex-Localization-5.0.0.zip**](https://github.com/DeoRex/OmniDex-Localization/releases/download/v5.0.0/OmniDex-Localization-5.0.0.zip). This package targets the English LIVE client for build 13468618. Check compatibility again after a patch.
 
 [Compare hauling offers](#compare-hauling-offers) · [More screenshots](#screenshots) · [Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
 
@@ -28,23 +28,13 @@ Look at the 160k and 163k offers. Both say **Direct Medium Cargo Haul** in the s
 
 ## Install on Windows
 
-For a plain-text guide, open [installation instructions.txt](installation%20instructions.txt) in Notepad.
+With Star Citizen closed, extract the ZIP and **drag the `Data` folder into `LIVE`**. On a fresh English install, this creates the entire folder structure and puts `global.ini` in place.
 
-1. **Close Star Citizen.** In File Explorer, turn on **View → Show → File name extensions**. Extract the ZIP. Open any enclosing folder until you see `Data`, this README and `USER.cfg.example` together.
-2. **Open the LIVE folder.** In the RSI Launcher, select **Star Citizen** and choose **LIVE**. Click the **gear icon (Settings)** and select **Show in Explorer**. This opens your installed `LIVE` folder directly. Leave this window open for the next steps.
-3. **Keep your current localization.** If `LIVE\Data\Localization\english\global.ini` exists, rename it to `globalold.ini`. If that backup name is taken, use a fresh name like `globalold-2.ini` and remember it. If there is already a `global(OmniDex).ini`, move it to a safe folder first. Skip this step on a clean installation.
-4. **Copy the extracted `Data` folder directly into `LIVE`.** Merge existing folders. If Windows asks to replace a file, cancel and check step 3. Copy only the `Data` folder. Avoid creating `LIVE\Data\Data`. Check the copied file at this path.
+To find `LIVE`, select **Star Citizen → LIVE** in the RSI Launcher, then choose **Settings (gear) → Show in Explorer**.
 
-   `LIVE\Data\Localization\english\global(OmniDex).ini`
+Start the game and look for **DeoRex's OmniDex 5.0.0** on the play screen. If it’s missing, check that the file is at `LIVE\Data\Localization\english\global.ini`.
 
-5. **Activate OmniDex.** In that `english` folder, remove **(OmniDex)** from the filename. Make sure there is just one `.ini` extension. Check the active file at this path.
-
-   `LIVE\Data\Localization\english\global.ini`
-
-   ![Press F2 on global(OmniDex).ini, highlight only (OmniDex), then press Delete and Enter to get global.ini.](OmniDex-Activation.png)
-
-6. **Enable English.** Look for `USER.cfg` directly inside `LIVE`. If it exists, back it up, then edit its language line to read `g_language = english`. Add the line if missing. Preserve all other settings. If there is no config, copy `USER.cfg.example` from the ZIP into `LIVE` and rename the copy to `USER.cfg`.
-7. **Start LIVE.** Look for **DeoRex's OmniDex 5.0.0** on the play screen. If it is missing, check for a doubled folder, a hidden `.txt` extension or the wrong game channel.
+Already using a custom localization? Save a copy of your `global.ini` outside `LIVE` before replacing it. See [Update or restore](#update-or-restore).
 
 ## Screenshots
 
@@ -338,9 +328,10 @@ Standard codes group similar ships and can repeat. In `2150`, the first two digi
 
 ## Update or restore
 
-- **Update** after a game patch. Keep your original pre-OmniDex backup. Save the current OmniDex file under another unused name, install the new file, then transfer your custom prefixes by vehicle key. Copying the entire old file back would undo the update.
-- **Disable** OmniDex with the game closed by renaming the active file to an unused name such as `global(OmniDex).ini`. To return to your previous pack, rename your saved `globalold.ini` back to `global.ini`. If you had no custom file before, leave no active `global.ini` in that folder.
-- **Restore your config** if needed. Return the language setting to its original value. Only remove a config created solely for OmniDex if you have made no other changes.
+Close Star Citizen before changing files.
+
+- **Update** by copying the new `Data` folder into `LIVE` and allowing Windows to replace `global.ini`. If you customized your ASOP order, save a copy first and transfer your prefixes by vehicle key.
+- **Disable** OmniDex by moving `LIVE\Data\Localization\english\global.ini` outside the game folder. To restore another localization, put its saved `global.ini` back in the `english` folder.
 - **Troubleshooting** — If a patch introduces raw @ labels, disable OmniDex and check the same screen again. When reporting an issue, include the game build, screen, exact item or contract and a screenshot with personal details hidden.
 
 ## Credits and scope

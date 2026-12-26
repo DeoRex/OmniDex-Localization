@@ -2,16 +2,14 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
-!/OmniDex-Activation.png
 !/installation instructions.txt
-!/USER.cfg.example
 !/Data/
 /Data/*
 !/Data/Localization/
 /Data/Localization/*
 !/Data/Localization/english/
 /Data/Localization/english/*
-!/Data/Localization/english/global(OmniDex).ini
+!/Data/Localization/english/global.ini
 
 !/screenshots/
 /screenshots/*

@@ -1,10 +1,9 @@
-/Data/Localization/english/global(OmniDex).ini -text diff
-/USER.cfg.example -text
+/Data/Localization/english/global.ini -text diff
 *.md text eol=lf
 /.gitignore export-ignore
 /.gitattributes export-ignore
 /.gitattributes text eol=lf
 /.gitignore text eol=lf
-"/installation instructions.txt" -text
+"/installation instructions.txt" -text whitespace=cr-at-eol
 
 /screenshots/*.webp binary
