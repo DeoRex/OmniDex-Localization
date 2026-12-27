@@ -54,11 +54,11 @@ The guide covers 42 faction and contact records. Some entries only have a starti
 
 ### Salvage rights
 
-Compare the first five claims. OmniDex puts the hull name in blue above the claim number. The current release also shows the location beside the hull when available.
+OmniDex shows the ship in blue with the location beside it. In the example on the right, you can spot three claims at **HUR-L4** without opening a briefing. Look for the Hammerhead, RAFT and Prowler.
 
 | Star Citizen default | OmniDex |
 | :---: | :---: |
-| <img src="screenshots/salvage-rights-cig.webp" alt="Default salvage offers start with the claim number and include the full ship name" width="327"> | <img src="screenshots/salvage-rights.webp" alt="The same first five claims with Vanguard Sentinel, Nomad, Corsair, M2 Hercules and Retaliator highlighted" width="350"> |
+| <img src="screenshots/salvage-rights-cig.webp" alt="Default salvage offers start with the claim number and include the full ship name" width="302"> | <img src="screenshots/salvage-rights.webp" alt="OmniDex salvage claims show the Hammerhead at HUR-L4 and the MOLE at HUR-L2 above their claim numbers" width="412"> |
 
 <details>
 <summary>Mercenary and bounty contracts</summary>
@@ -198,7 +198,7 @@ A fixed SCU figure in a hauling title is the listed cargo volume. Check the brie
 
 ### Salvage and recovery
 
-Salvage claims show the short ship name in blue brackets followed by the location, for example `[Retaliator] | CRU-L1`. The claim number and salvage rights appear on the next line. The briefing retains the full ship label. Fleet Manager names and sorting numbers are unchanged.
+Salvage claims show the short ship name in blue brackets followed by the location, for example `[HAMMERHEAD] | HUR-L4`. The claim number and salvage rights appear on the next line. The briefing retains the full ship label. Fleet Manager names and sorting numbers are unchanged.
 
 Cargo recovery offers show the mission name first. On the next line, the bracketed hull identifies the recovery target. The location after the divider comes from the same field as the pickup site in the briefing. The delivery destination stays in the briefing. Long addresses can wrap. A slash separates possible hulls on shared jobs. Prices on salvage claims show the configured buy-in, separate from the payout. Confirm the offer before accepting. Turn-in contracts can require components as well as material. A recovery objective does not establish salvage rights.
 
