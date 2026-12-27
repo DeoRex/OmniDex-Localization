@@ -1,5 +1,5 @@
 DeoRex's OmniDex [Localization]
-Star Citizen 5.0.0 LIVE  |  English  |  Windows
+Star Citizen 5.0.0 LIVE  |  Build 13486822  |  English  |  Windows
 
 Close Star Citizen. Drag the Data folder from the extracted ZIP into LIVE.
 The Data folder includes everything you need for a fresh English install.
@@ -13,3 +13,9 @@ LIVE\Data\Localization\english\global.ini
 
 Already using a custom global.ini? Save a copy outside LIVE before
 replacing it, especially if you customized your ship order.
+
+For the Rep Guide, open mobiGlas, select Rep, choose a faction,
+then select Rep Guide next to Career.
+
+Screenshots and fleet sorting instructions
+https://github.com/DeoRex/OmniDex-Localization#rep-guide

@@ -2,13 +2,13 @@
 
 *Enhanced Information for the Informed Citizen*
 
-**Star Citizen 5.0.0 LIVE · English · Build 13468618**
+**Star Citizen 5.0.0 LIVE · English · Build 13486822**
 
-OmniDex puts route details in contract titles, equipment stats in item descriptions and ship roles in Fleet Manager. You can also choose which ships appear first at the ASOP terminal.
+OmniDex shows routes in contract titles, equipment stats in item descriptions and ship roles in Fleet Manager. Open [Rep Guide](#rep-guide) for faction-specific jobs and rank requirements. You can also choose which ships appear first at the ASOP terminal.
 
-[**Download OmniDex-Localization-5.0.0.zip**](https://github.com/DeoRex/OmniDex-Localization/releases/download/v5.0.0/OmniDex-Localization-5.0.0.zip). This package targets the English LIVE client for build 13468618. Check compatibility again after a patch.
+[**Download OmniDex-Localization-5.0.0.zip**](https://github.com/DeoRex/OmniDex-Localization/releases/download/v5.0.0/OmniDex-Localization-5.0.0.zip). This package targets the English LIVE client for build 13486822. Check compatibility again after a patch.
 
-[Compare hauling offers](#compare-hauling-offers) · [More screenshots](#screenshots) · [Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
+[Compare hauling offers](#compare-hauling-offers) · [Rep Guide](#rep-guide) · [More screenshots](#screenshots) · [Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
 
 **Made by the Community.** OmniDex is an unofficial Star Citizen fan project by DeoRex. It is independent of the Cloud Imperium group of companies. Star Citizen and all third-party content belong to their respective owners.
 
@@ -36,11 +36,25 @@ Start the game and look for **DeoRex's OmniDex 5.0.0** on the play screen. If it
 
 Already using a custom localization? Save a copy of your `global.ini` outside `LIVE` before replacing it. See [Update or restore](#update-or-restore).
 
+## Rep Guide
+
+Open **mobiGlas**, select **Rep**, choose a faction and click **Rep Guide** next to **Career**. Career still shows your standing. Rep Guide replaces the Dossier tab.
+
+![The red circle marks Rep Guide beside Career on the Adagio Holdings reputation screen](screenshots/rep-guide-tab.webp)
+
+Start with **Overview** for your rank. For example, an Adagio applicant can take a nearby 300 or 500 aUEC claim in an armed ship. Strip the guns for resale before destroying the wreck if you want to recover the fee.
+
+![Adagio Holdings guide showing starter claims in Stanton and how to unlock the next salvage tier](screenshots/rep-guide-adagio.webp)
+
+Scroll down for **Where to Go**, **What to Run**, **Requirements**, **Base Rep** and **Field Tips**. If the wheel skips a section, drag the scrollbar. Some jobs require standing with both the employer and a guild.
+
+The guide covers 42 faction and contact records. Some entries only have a starting tip or a note about unconfirmed rewards. Seven records lack separate text fields, and a few profiles reuse a field twice. Contract availability and actual reputation gains can vary.
+
 ## Screenshots
 
 ### Salvage rights
 
-Compare the first five claims. OmniDex puts the hull name in blue above the claim number so you can scan the ships and fees together.
+Compare the first five claims. OmniDex puts the hull name in blue above the claim number. The current release also shows the location beside the hull when available.
 
 | Star Citizen default | OmniDex |
 | :---: | :---: |
@@ -190,9 +204,9 @@ Cargo recovery offers show the mission name first. On the next line, the bracket
 
 Medium Covalex and Red Wind recoveries identify the A2 Hercules in the title. Open the briefing for hostile ship totals and wave details where available. Counts cover all configured waves, including reinforcements. An uncrewed cargo ship can have hostile escorts. Missing threat information never guarantees a safe site.
 
-Cooldown refers to the personal timer. Approximate times use the configured base before variation. None (personal) means the personal timer is disabled or zero. Availability can still depend on other players, prerequisites and mission generation. Shared descriptions can cover multiple variants. Unconfirmed means a time override conflicts with the enabled setting.
+When available, the description starts with encounter warnings, equipment, rewards, ship details and blueprint lists. The original briefing follows. Base reputation is shown only for matching fixed game-data rewards. Live bonuses, penalties and mission outcomes can affect the final award. Missing amounts mean the value is unconfirmed.
 
-When available, the description starts with encounter warnings and equipment, reward information, cooldowns, ship details and blueprint lists. The original briefing follows. Base reputation is shown only for matching fixed game-data rewards. Live bonuses, penalties and mission outcomes can affect the final award. Missing amounts mean the value is unconfirmed.
+**Ship In Distress** shows the short ship name in the offer list. Briefings omit personal cooldown estimates because a single description can cover several different timers. Some earlier screenshots still show those estimates.
 
 ### Mission objectives
 
