@@ -2,7 +2,7 @@
 
 OmniDex is a custom English `global.ini` for Star Citizen. See **hauling routes**, **salvage ships and locations**, and **possible blueprint rewards** before accepting a contract. Check weapon and ship component stats in item descriptions, look up faction reputation guides in mobiGlas, and choose which ships appear first at the ASOP terminal.
 
-**[Download OmniDex 5.0.0 for Windows (ZIP)](https://github.com/DeoRex/OmniDex-Localization/releases/download/v5.0.0/OmniDex-Localization-5.0.0.zip)** · [Install on Windows](#install-on-windows) · [Latest release and checksum](https://github.com/DeoRex/OmniDex-Localization/releases/latest)
+**[Download OmniDex 5.0.0 for Windows (ZIP)](https://github.com/DeoRex/OmniDex-Localization/releases/download/v5.0.0/OmniDex-Localization-5.0.0.zip)** · [Compare default and OmniDex contracts](https://deorex.github.io/OmniDex-Localization/) · [Install on Windows](#install-on-windows) · [Latest release and checksum](https://github.com/DeoRex/OmniDex-Localization/releases/latest)
 
 **Star Citizen 5.0.0 LIVE · English · Build 13486822**
 
