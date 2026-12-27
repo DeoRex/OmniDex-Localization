@@ -1,26 +1,22 @@
-# DeoRex's OmniDex [Localization]
+# OmniDex for Star Citizen • English localization
 
-*Enhanced Information for the Informed Citizen*
+OmniDex is a custom English `global.ini` for Star Citizen. See **hauling routes**, **salvage ships and locations**, and **possible blueprint rewards** before accepting a contract. Check weapon and ship component stats in item descriptions, look up faction reputation guides in mobiGlas, and choose which ships appear first at the ASOP terminal.
+
+**[Download OmniDex 5.0.0 for Windows (ZIP)](https://github.com/DeoRex/OmniDex-Localization/releases/download/v5.0.0/OmniDex-Localization-5.0.0.zip)** · [Install on Windows](#install-on-windows) · [Latest release and checksum](https://github.com/DeoRex/OmniDex-Localization/releases/latest)
 
 **Star Citizen 5.0.0 LIVE · English · Build 13486822**
 
-OmniDex shows routes in contract titles, equipment stats in item descriptions and ship roles in Fleet Manager. Open [Rep Guide](#rep-guide) for faction-specific jobs and rank requirements. You can also choose which ships appear first at the ASOP terminal.
+Extract the ZIP and drag `Data` into `LIVE`. No installer or background app is required. Check the latest release after a game patch.
 
-[**Download OmniDex-Localization-5.0.0.zip**](https://github.com/DeoRex/OmniDex-Localization/releases/download/v5.0.0/OmniDex-Localization-5.0.0.zip). This package targets the English LIVE client for build 13486822. Check compatibility again after a patch.
-
-[Compare hauling offers](#compare-hauling-offers) · [Rep Guide](#rep-guide) · [More screenshots](#screenshots) · [Install on Windows](#install-on-windows) · [Contracts](#contract-list-and-briefings) · [Equipment](#equipment-and-resources) · [Fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
+[Hauling routes](#compare-hauling-offers) · [Salvage claims](#salvage-rights) · [Faction Rep Guide](#rep-guide) · [Contracts and blueprints](#contract-list-and-briefings) · [Equipment stats](#equipment-and-resources) · [ASOP fleet sorting](#organize-your-asop-fleet) · [Update or restore](#update-or-restore)
 
 **Made by the Community.** OmniDex is an unofficial Star Citizen fan project by DeoRex. It is independent of the Cloud Imperium group of companies. Star Citizen and all third-party content belong to their respective owners.
 
-> **Distribution notice**
->
-> OmniDex adds information to Star Citizen's existing English localization. Cloud Imperium Games (CIG) may ask me to stop distributing it at any time. If CIG asks, I will stop distribution and promptly remove the localization from this repository and all release downloads I control.
->
-> Use this community localization at your own discretion. See the [Community Localization Update](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/star-citizen-community-localization-update), [RSI Terms of Service](https://robertsspaceindustries.com/en/tos) and [fan localization policy](https://support.robertsspaceindustries.com/hc/en-us/articles/360006895793-Star-Citizen-Fankit-and-Fandom-FAQ).
+[Distribution notice and CIG policies](#distribution-notice)
 
 ## Compare hauling offers
 
-Look at the 160k and 163k offers. Both say **Direct Medium Cargo Haul** in the standard list. OmniDex shows that the first goes from Orison to Seraphim and the other brings you back.
+Which Covalex hauling contracts make a round trip? Both the 160k and 163k offers say **Direct Medium Cargo Haul** in the standard list. OmniDex shows that the first goes from Orison to Seraphim and the other brings you back. [See all four city and station pairs](#city-shuttles-and-hauling).
 
 | Star Citizen default | OmniDex |
 | :---: | :---: |
@@ -28,17 +24,17 @@ Look at the 160k and 163k offers. Both say **Direct Medium Cargo Haul** in the s
 
 ## Install on Windows
 
-With Star Citizen closed, extract the ZIP and **drag the `Data` folder into `LIVE`**. On a fresh English install, this creates the entire folder structure and puts `global.ini` in place.
+Already using a custom localization? Save a copy of your `global.ini` outside `LIVE` before replacing it.
 
-To find `LIVE`, select **Star Citizen → LIVE** in the RSI Launcher, then choose **Settings (gear) → Show in Explorer**.
+1. Close Star Citizen and extract **OmniDex-Localization-5.0.0.zip** from the [release assets](https://github.com/DeoRex/OmniDex-Localization/releases/latest).
+2. In the RSI Launcher, select **Star Citizen → LIVE** and choose **Settings (gear) → Show in Explorer**.
+3. Drag the extracted **`Data` folder into `LIVE`**. Start the game and look for **DeoRex's OmniDex 5.0.0** on the play screen.
 
-Start the game and look for **DeoRex's OmniDex 5.0.0** on the play screen. If it’s missing, check that the file is at `LIVE\Data\Localization\english\global.ini`.
-
-Already using a custom localization? Save a copy of your `global.ini` outside `LIVE` before replacing it. See [Update or restore](#update-or-restore).
+**Where does global.ini go?** The final path is `LIVE\Data\Localization\english\global.ini`. A fresh English install may have no `Data` folder. Copying the folder from the ZIP creates the full path.
 
 ## Rep Guide
 
-Open **mobiGlas**, select **Rep**, choose a faction and click **Rep Guide** next to **Career**. Career still shows your standing. Rep Guide replaces the Dossier tab.
+To find a faction reputation guide in Star Citizen, open **mobiGlas → Rep**, choose a faction and select **Rep Guide** beside **Career**. Rep Guide replaces the Dossier tab. Career still shows your standing.
 
 ![The red circle marks Rep Guide beside Career on the Adagio Holdings reputation screen](screenshots/rep-guide-tab.webp)
 
@@ -346,8 +342,19 @@ Close Star Citizen before changing files.
 
 - **Update** by copying the new `Data` folder into `LIVE` and allowing Windows to replace `global.ini`. If you customized your ASOP order, save a copy first and transfer your prefixes by vehicle key.
 - **Disable** OmniDex by moving `LIVE\Data\Localization\english\global.ini` outside the game folder. To restore another localization, put its saved `global.ini` back in the `english` folder.
-- **Troubleshooting** — If a patch introduces raw @ labels, disable OmniDex and check the same screen again. When reporting an issue, include the game build, screen, exact item or contract and a screenshot with personal details hidden.
+
+### Why do I see missing text or @ labels after a patch?
+
+A new Star Citizen build can change the text keys. Disable OmniDex and check the same screen again. If that fixes the labels, check the [latest compatible release](https://github.com/DeoRex/OmniDex-Localization/releases/latest) before reinstalling. To [report a problem](https://github.com/DeoRex/OmniDex-Localization/issues/new), include the game build, screen, item or contract name and a screenshot with personal details hidden.
 
 ## Credits and scope
 
+*DeoRex's OmniDex [Localization] · Enhanced Information for the Informed Citizen*
+
 OmniDex uses CIG’s English localization. [MrKraken’s StarStrings](https://github.com/MrKraken/StarStrings) was a reference during development. Some missing labels use OmniDex wording inferred from game records. This version targets LIVE only.
+
+## Distribution notice
+
+OmniDex adds information to Star Citizen's existing English localization. Cloud Imperium Games (CIG) may ask me to stop distributing it at any time. If CIG asks, I will stop distribution and promptly remove the localization from this repository and all release downloads I control.
+
+Use this community localization at your own discretion. See the [Community Localization Update](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/star-citizen-community-localization-update), [RSI Terms of Service](https://robertsspaceindustries.com/en/tos) and [fan localization policy](https://support.robertsspaceindustries.com/hc/en-us/articles/360006895793-Star-Citizen-Fankit-and-Fandom-FAQ).

@@ -1,0 +1,134 @@
+:root {
+  color-scheme: dark;
+  --sky:#07111c; --line:#243544; --light:#f4faff; --mint:#60eee1; --text:#bbccdc;
+  font:17px/1.6 "Segoe UI", system-ui, sans-serif;
+  color:var(--text); background:var(--sky);
+}
+* {box-sizing:border-box}
+body,figure,h1,h2,h3,p,ol,fieldset {margin:0}
+.wrap {width:min(1160px,89%); margin:auto}
+a {color:var(--mint); text-underline-offset:4px}
+a:hover {color:white}
+:focus-visible,.switch input:focus-visible + label {outline:3px solid #ffc777; outline-offset:4px}
+img {display:block; width:100%; height:auto}
+.sr,.skip:not(:focus) {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+.skip:focus {position:absolute; z-index:5; padding:1rem; background:var(--sky)}
+strong,h1,h2,h3 {color:var(--light)}
+header,nav,.brand,.actions,.bar,.switch,footer,footer div {display:flex; align-items:center}
+header,footer,.bar {justify-content:space-between}
+header {height:76px}
+header a,footer a {text-decoration:none; color:inherit}
+.brand {gap:10px; color:white; font-weight:700; letter-spacing:-.8px; font-size:23px}
+.brand img {width:34px}
+nav {gap:clamp(15px,3vw,38px); font-size:15px; font-weight:600}
+.git {color:var(--mint)}
+.intro {
+  position:relative; isolation:isolate; overflow:hidden;
+  background:radial-gradient(ellipse at 78% 80%,#17475e 0%,#0d283b 28%,transparent 65%),linear-gradient(140deg,#0e2032,#06101c 62%);
+  border-block:1px solid var(--line);
+}
+.intro:before,.intro:after {content:""; position:absolute; inset:0; z-index:-1; pointer-events:none}
+.intro:before {
+  background:radial-gradient(circle at 35% 52%,#d8eeff 0.8px,transparent 1.3px) 0 0/147px 131px,
+    radial-gradient(circle at 19% 33%,#83e7f8 0.7px,transparent 1px) 0 0/93px 177px,
+    radial-gradient(circle at 82% 41%,white 0.9px,transparent 1.2px) 0 0/217px 219px;
+  opacity:.55; mask-image:linear-gradient(90deg,transparent 10%,black 80%);
+}
+.intro:after {
+  inset:auto auto -102vw 42%; width:132vw; height:132vw; border-radius:50%;
+  box-shadow:0 0 1px 1px #a3fff7,0 0 12px 3px #50e6fc80,0 0 70px 16px #1aa7ef45,0 0 110px #1a90ce66 inset;
+  background:radial-gradient(closest-side,#07111c 87%,#0a2437 96%,#114364 99%,#74cde6);
+}
+.hero,.rep,.install {display:grid; align-items:center; gap:7%; grid-template-columns:1.05fr .95fr}
+.hero {padding-block:clamp(52px,6vw,90px)}
+.eyebrow,.label,.version,code,li:before {font-family:Consolas,"Courier New",monospace}
+.eyebrow,.label {font-weight:700; color:var(--mint); letter-spacing:.12em; font-size:14px; text-transform:uppercase}
+.eyebrow:before {content:""; display:inline-block; width:25px; border-top:2px solid; vertical-align:middle; margin-right:13px}
+h1,h2,h3 {line-height:1.08; text-wrap:balance}
+h1 {font-size:clamp(76px,8.6vw,122px); font-weight:700; letter-spacing:-.052em; margin:14px 0 22px -.055em}
+h1 span {color:var(--mint)}
+.lead {font-size:clamp(19px,1.5vw,22px); color:#d5e1ea; line-height:1.5; max-width:49ch}
+.actions {gap:24px; flex-wrap:wrap; margin:34px 0 16px}
+.download {display:inline-flex; align-items:center; justify-content:center; gap:11px; color:#04202a; background:var(--mint); border-radius:6px; font-weight:700; text-decoration:none; padding:14px 22px}
+.download:hover {background:#adfff6; color:#00161b}
+.version {font-size:14px; color:#b0c6d9}
+.small,footer {font-size:14px; color:#a2b6c8}
+.small {margin-top:6px}
+code {color:#d6eafa; overflow-wrap:anywhere}
+.under {display:inline-block; font-size:16px; font-weight:600; text-decoration-color:#60eee17a}
+.viewer {padding:0; min-width:0; width:100%; max-width:500px; justify-self:end; border:1px solid #44657a; border-radius:16px; overflow:hidden; background:#0b1a28; box-shadow:0 24px 65px #020b1673}
+.bar {padding:13px 18px}
+.label {font-size:12px; color:#c0d7e5}
+.switch {background:#020c16; border-radius:6px; padding:3px}
+.switch label {font-size:14px; padding:5px 13px; font-weight:600; border-radius:4px; cursor:pointer}
+.switch label:hover {color:white}
+.switch :checked + label {background:#194655; color:#8dfff0}
+figure a,.shot,.wide {display:block; overflow:hidden; cursor:zoom-in}
+figure a {aspect-ratio:1.24; position:relative; border-block:1px solid var(--line)}
+figure img {position:absolute; width:124%; left:-15%; top:-4%}
+.base img {width:102%; left:-2%; top:0}
+.base,.viewer:has(#default:checked) .mod {display:none}
+.viewer:has(#default:checked) .base {display:block}
+@supports not selector(:has(*)) { .switch {display:none} }
+figcaption {padding:14px 20px; min-height:4.95em; font-size:15px; line-height:1.45}
+.block {padding-block:clamp(52px,6vw,86px); border-bottom:1px solid var(--line)}
+h2 {font-size:clamp(34px,3.25vw,48px); letter-spacing:-.045em; margin:14px 0 24px}
+.examples {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:3%; margin-top:38px}
+.shot,.wide {border:1px solid #344c60; border-radius:10px}
+.shot {aspect-ratio:1.6}
+.shot img {height:100%; object-fit:cover; object-position:center top}
+.fleet img {object-position:left center}
+.shot:hover,.wide:hover {border-color:var(--mint)}
+h3 {font-size:clamp(21px,1.7vw,25px); letter-spacing:-.025em; margin:22px 0 12px}
+article p,.rep p,.install p {margin-bottom:16px}
+article {display:flex; flex-direction:column}
+article .under {margin-top:auto}
+.rep,.install {grid-template-columns: .84fr 1.16fr}
+.install {align-items:start}
+ol {list-style:none; padding:0 0 12px; counter-reset:steps}
+li {position:relative; margin:0 0 22px; padding-left:48px; counter-increment:steps}
+li:before {content:counter(steps,decimal-leading-zero); position:absolute; left:0; color:var(--mint); font-weight:700}
+details {border-top:1px solid var(--line)}
+summary {cursor:pointer; padding:15px 0; font-weight:600; color:white}
+summary::marker {color:var(--mint)}
+footer {padding:35px 0 50px; gap:20px}
+footer p {max-width:72ch}
+footer div {gap:22px; flex-shrink:0}
+@media(max-width:950px) {
+  .hero,.rep,.install {gap:34px; grid-template-columns:1fr 1fr}
+  .actions {gap:15px}
+  .label {font-size:11px}
+  .bar {padding:10px}
+  .switch label {padding:5px 8px}
+  .eyebrow {font-size:12px}
+  .examples {gap:20px}
+}
+@media(max-width:790px) {
+  .hero,.rep,.install,.examples {grid-template-columns:1fr; gap:38px}
+  .wrap {width:min(89%,570px)}
+  .intro:after {inset:auto auto -1110px -120px; width:1600px; height:1500px}
+  .viewer {max-width:none}
+  .actions {margin-top:26px; gap:20px}
+  header {height:66px}
+  nav a:first-child {display:none}
+  .lead {font-size:19px}
+  h1 {font-size:clamp(64px,18vw,100px)}
+  .shot {aspect-ratio:1.88}
+  .bar {padding:12px 16px}
+  footer {align-items:start; flex-direction:column}
+}
+@media(max-width:490px) {
+  nav {font-size:14px; gap:16px}
+  nav .git {display:none}
+  .brand {font-size:20px; gap:6px}
+  .brand img {width:28px}
+  .bar {padding:9px}
+  .eyebrow {letter-spacing:.06em}
+  .eyebrow:before {width:15px; margin-right:8px}
+  .version {font-size:13px}
+  .actions {gap:14px; justify-content:center}
+  .download {width:100%}
+  .label {letter-spacing:.05em}
+  .switch label {font-size:13px}
+  .small {line-height:1.45}
+}

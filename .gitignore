@@ -14,3 +14,15 @@
 !/screenshots/
 /screenshots/*
 !/screenshots/*.webp
+
+!/docs/
+/docs/*
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/style.css
+!/docs/mark.svg
+!/docs/share.png
+!/docs/sitemap.xml
+!/docs/images/
+/docs/images/*
+!/docs/images/*.webp

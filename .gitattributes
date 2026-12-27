@@ -7,3 +7,10 @@
 "/installation instructions.txt" -text whitespace=cr-at-eol
 
 /screenshots/*.webp binary
+/docs/** export-ignore
+/docs/images/*.webp binary
+/docs/share.png binary
+/docs/*.html text eol=lf
+/docs/*.css text eol=lf
+/docs/*.svg text eol=lf
+/docs/*.xml text eol=lf
